@@ -1,0 +1,100 @@
+{
+  "data_git_sha": "d5175cfb81dbc81b51dee0ad246962584e8f75c7",
+  "expected_sha_match": true,
+  "rows": 10400,
+  "series": 100,
+  "weeks_per_series": 104,
+  "active_transitions": 610,
+  "termination_transitions": 100,
+  "right_censored": 0,
+  "original": {
+    "alpha_inverse_first_end_index": 0.14084507042253522,
+    "mean_first_end_index": 7.1,
+    "conditional_stationary_vector": [
+      0.26643869080933313,
+      0.2569299183775332,
+      0.2845484362714561,
+      0.1920829545416775
+    ]
+  },
+  "mean_active_weeks": 6.1,
+  "active_weeks_median": 5.0,
+  "active_weeks_range": [
+    1,
+    27
+  ],
+  "metrics": {
+    "lambda": 0.8422934965920135,
+    "alpha_per_week": 0.1716267547021263,
+    "qsd_termination_probability": 0.15770650340798653,
+    "qsd_expected_weeks": 6.340892597263419,
+    "feature_start_expected_weeks": 6.100000000000002,
+    "m_TPR": 0.26753825478073356,
+    "m_Feature": 0.24943272128112276,
+    "m_Display": 0.2813962755934117,
+    "m_F+D": 0.201632748344732
+  },
+  "generator_truth": {
+    "lambda": 0.8393276351197547,
+    "alpha_per_week": 0.17515414204466898,
+    "qsd_termination_probability": 0.16067236488024528,
+    "qsd_expected_weeks": 6.223845654760449,
+    "feature_start_expected_weeks": 5.912917271407837,
+    "m_TPR": 0.2837103354405143,
+    "m_Feature": 0.20912547912175533,
+    "m_Display": 0.2557430019604403,
+    "m_F+D": 0.25142118347729
+  },
+  "holdout": {
+    "seed": 175697,
+    "n_train": 80,
+    "n_test": 20,
+    "brier_average_1_12": 0.18833540455018558,
+    "geometric_brier_average_1_12": 0.1881690817667952,
+    "mae_average_1_12": 0.04376659678842062,
+    "geometric_mae_average_1_12": 0.04378105547271979
+  },
+  "bootstrap": {
+    "seed": 175696,
+    "replicates": 5000,
+    "cluster_unit": "series_id"
+  },
+  "age_stress": {
+    "first_3_transition_steps_base_then_1_5x_termination": {
+      "survival_week_4": 0.43636224132590107,
+      "survival_week_8": 0.14979449007449783,
+      "mean_weeks_approx_sum_survival_0_199": 4.905999530528141
+    }
+  },
+  "sales_summary": {
+    "TPR": {
+      "n": 124,
+      "mean": 237.7701612903226,
+      "sd": 19.099946706769007
+    },
+    "Feature": {
+      "n": 260,
+      "mean": 270.08961538461534,
+      "sd": 20.277971954060067
+    },
+    "Display": {
+      "n": 119,
+      "mean": 258.77226890756305,
+      "sd": 19.30690104235476
+    },
+    "F+D": {
+      "n": 107,
+      "mean": 340.0084112149533,
+      "sd": 20.87196875063347
+    },
+    "End": {
+      "n": 9790,
+      "mean": 199.72365679264556,
+      "sd": 20.05465226941207
+    }
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5"
+  }
+}

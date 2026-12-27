@@ -1,5 +1,7 @@
 # Quasi-Stationary Dynamics of CPG Promotions
 
+> **Revised numerical analysis (Version 2)**: use [v2/README.md](v2/README.md) for the corrected estimator and reproducible outputs. The original code and outputs below are preserved as the Version 1 record; the original row-normalized estimate does not describe the substochastic quasi-stationary distribution when stopping probabilities differ by state. The manuscript revision is ongoing.
+
 This repository contains the simulated dataset and Python code used in the paper:
 
 > **Quasi-Stationary Promotion Modeling: Measuring the Lifespan and Effectiveness of Marketing Promotions**
