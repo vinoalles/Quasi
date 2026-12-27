@@ -15,4 +15,4 @@ The revised estimator retains transitions to the absorbing End state in the deno
 
 The results are simulated, not retailer measurements or estimates of causal sales lift or ROI. This code revision accompanies the ongoing revision of F1000Research article 14:1457 (https://doi.org/10.12688/f1000research.175696.1); it does not imply that Version 2 of the manuscript has been published or approved by reviewers.
 
-Original archive: https://doi.org/10.5281/zenodo.17925573.
+The Version 1 dataset-and-code DOI (https://doi.org/10.5281/zenodo.17925573) now resolves to a tombstone indicating removal as a duplicate. The original simulation CSV is preserved in this repository. A new verified archival deposit is pending.
